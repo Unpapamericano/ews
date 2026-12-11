@@ -1,4 +1,15 @@
-# Web Scraping Full Course 2023 | Build and Deploy eCommerce Price Tracker
+# Pricewise price tracker
+
+Explore the upstream Next.js tutorial project and its product scraping and notification components.
+
+This repository is a fork of [adrianhajdin/pricewise](https://github.com/adrianhajdin/pricewise). The upstream documentation follows.
+
+## Start here
+
+- [lib/scraper/index.ts](lib/scraper/index.ts)
+- [lib/nodemailer/index.ts](lib/nodemailer/index.ts)
+
+
 ![Web Scraping](https://i.ibb.co/jR6LM2T/Thumbnail.png)
 
 ## Introduction
